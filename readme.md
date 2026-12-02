@@ -1,42 +1,62 @@
-<h2> 𝐇𝐢 𝐭𝐡𝐞𝐫𝐞, 𝐈'𝐦 𝐅𝐞𝐫𝐧𝐚𝐧𝐝𝐨 𝐝𝐨𝐬 𝐒𝐚𝐧𝐭𝐨𝐬! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" alt="waving hand" width="30px"></h2>
 
-<img align='right' src='https://media.tenor.com/40q2xXN6gfMAAAAi/meowth-pokemon.gif' width='200"'>
+<h2>Hi there, I'm Fernando dos Santos! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" alt="Waving hand" width="30"></h2>
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-BDC27E?style=for-the-badge&logo=inspire&logoColor=black&link=https://www.linkedin.com/in/havenove/)](https://www.linkedin.com/in/havenove/)
-[![Gmail Badge](https://img.shields.io/badge/Gmail-90A955?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:havekyuu@gmail.com)](mailto:havekyuu@gmail.com)
-[![Instagram Badge](https://img.shields.io/badge/Instagram-4F772D?style=for-the-badge&logo=instagram&logoColor=white&link=https://www.instagram.com/f.santm/)](https://www.instagram.com/f.santm/)
-[![Telegram Badge](https://img.shields.io/badge/Telegram-31572C?style=for-the-badge&logo=telegram&logoColor=white&link=https://t.me/havenove)](https://t.me/havenove)
+<img align="right" src="https://media.tenor.com/40q2xXN6gfMAAAAi/meowth-pokemon.gif" width="180" alt="Meowth">
 
-I'm a tech enthusiast and an Information Systems student at the State University of Paraná (UENP), Brazil.
-Hailing from a small town, I'm driven by curiosity and a passion for exploring, customizing, and deeply understanding how things really work. **Catholic  ✝️**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-90A955?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/havenove/)
 
-## ⚡ Technologies & Passions That Drive Me
-I'm the kind of person who loves to dig deep, "get my hands dirty," and tweak technology until it feels just right.
+I'm a software developer and Information Systems student at the State University of Northern Paraná (UENP), Brazil.
 
-● Front-end Development: Building responsive and user-friendly interfaces with a focus on clean code and great user experiences.
+Driven by curiosity, I enjoy building software, exploring technology beyond its surface, and understanding how things work under the hood.
 
-![JS Badge](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=YELLOW)
-![HTML Badge](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=ORANGE)
-![LINUX Badge](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=ORANGE)
-![CSS3 Badge](https://img.shields.io/badge/CSS-000000?&style=for-the-badge&logo=css&logoColor=61DAFB)
+I believe technology should be functional, intuitive, and thoughtfully designed.
 
-● Linux: I enjoy exploring alternative distros, the power of the terminal, and full system customization. I'm very hands-on with the "under-the-hood" work, including:
-  
-- System Troubleshooting: Diagnosing and fixing boot issues, dependency conflicts, and general system repair.
-- Disk & Partition Management: Formatting, advanced partitioning (like fdisk/gparted), and setting up filesystems.
-- Package & Repository Handling: Working with various package managers and managing software sources.
-- Bare-Metal & Repair: Full system installations, dual-boot setups, and computer repair/recovery.
+**Catholic ✝️**
 
-● Advanced Android: An enthusiast of rooting, custom ROMs, recovery mods (TWRP/OrangeFox), bootloader unlocking, and exploring Android beyond its factory settings.
+## ⚡ Technologies & Tools
 
-● UI/UX Customization: A firm believer in interfaces that are not just beautiful, but also intuitive, smooth, and enjoyable to use.
+**Languages**
 
-● Crypto & Blockchain: Actively following the crypto space from wallets and market trends to blockchain technologies and the concept of decentralization.
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=databricks&logoColor=white)
 
-## 😎 Let's Connect!
-- 💬 Open to talk about anything and everything — **just ask!**
+**Web & Databases**
 
-- 🎮 Let’s play together! :): [![EPIC Badge](https://img.shields.io/badge/Epic%20Games-000000?&style=for-the-badge&logo=epicgames&logoColor=WHITE&link=https://launcher.store.epicgames.com/u/f5a9ced054a7488a8c7f9013e32645be)](https://launcher.store.epicgames.com/u/f5a9ced054a7488a8c7f9013e32645be)
-- 🎯 Check out what I’ve been building: [![GITHUB Badge](https://img.shields.io/badge/Github-000000?&style=for-the-badge&logo=github&logoColor=ad1aca&link=https://github.com/Havenove?tab=repositories)](https://github.com/Havenove?tab=repositories)
-- 🎧 Music is always on — tune in with me: [![Spotify Badge](https://img.shields.io/badge/Spotify-000000?&style=for-the-badge&logo=spotify&logoColor=WHITE&link=https://open.spotify.com/user/nz926x14pjwd4k8ylirej4yyh)](https://open.spotify.com/user/nz926x14pjwd4k8ylirej4yyh)
-- ❤️ _Despite everything, it's still you._
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=663399)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=646CFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+**Systems & Tools**
+
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Windows](https://img.shields.io/badge/Windows-000000?style=for-the-badge&logoColor=0078D4)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
+![Android](https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=3DDC84)
+
+## 🌱 Interests & Passions
+
+- **Software Engineering:** Building efficient, maintainable, and practical software solutions.
+- **Linux & Operating Systems:** Exploring distributions, system internals, troubleshooting, and customization.
+- **Android:** Custom ROMs, recovery environments, and system-level modifications.
+- **UI/UX Design:** Creating clean, intuitive, and enjoyable digital experiences.
+- **AI & Automation:** Exploring intelligent tools, agentic development, and process automation.
+- **Blockchain:** Interested in decentralized technologies and their potential applications.
+
+## 🛠️ What I'm Building
+
+Currently focused on developing independent software solutions, with an emphasis on performance, usability, and real-world applications.
+
+- Desktop applications built with Rust.
+- Point-of-sale and business management systems.
+- Personal projects involving automation and emerging technologies.
+
+[![Repositories](https://img.shields.io/badge/Explore_my_projects-4F772D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Havenove?tab=repositories)
+
+---
+
+<sub>❤️ Despite everything, it's still you.</sub>
