@@ -1,7 +1,7 @@
 
 <h2>Hi there, I'm Fernando dos Santos! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" alt="Waving hand" width="30"></h2>
 
-<img align="right" src="https://media.tenor.com/40q2xXN6gfMAAAAi/meowth-pokemon.gif" width="180" alt="Meowth">
+<img align="right" src="https://media.tenor.com/40q2xXN6gfMAAAAi/meowth-pokemon.gif" width="200" alt="Meowth">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-90A955?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/havenove/)
 
